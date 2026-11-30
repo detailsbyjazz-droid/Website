@@ -145,7 +145,7 @@
         if (typeof item.image !== 'string' || typeof item.post_url !== 'string') return false;
         const imageParts = item.image.split('/');
         if (imageParts.length !== 3 || imageParts[0] !== 'images' || imageParts[1] !== 'instagram-feed') return false;
-        if (!/^photo-[1-8]\\.(jpg|png|webp)$/.test(imageParts[2])) return false;
+        if (!/^photo-[1-8][.](jpg|png|webp)$/.test(imageParts[2])) return false;
         try {
           const url = new URL(item.post_url);
           return url.protocol === 'https:' && (url.hostname === 'instagram.com' || url.hostname === 'www.instagram.com');
