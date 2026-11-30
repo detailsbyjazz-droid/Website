@@ -100,7 +100,7 @@ footer{padding:38px 0;color:var(--muted);border-top:1px solid var(--line);font-s
     url('images/detailsbyjazz-hero.webp') center/cover no-repeat;
 }
 
-/* What to Expect and conceptual interior comparison */
+/* What to Expect booking process */
 .booking-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .booking-step{min-width:0;padding:24px}
 .booking-step-number{display:block;color:#76c7ff;font-size:1.9rem;font-weight:800;letter-spacing:-.04em;margin-bottom:24px}
@@ -109,15 +109,5 @@ footer{padding:38px 0;color:var(--muted);border-top:1px solid var(--line);font-s
 .booking-next{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-top:23px;padding:22px 28px;border:1px solid var(--line);border-radius:22px;background:rgba(27,152,232,.07)}
 .booking-next p{color:var(--muted);margin:0}
 .booking-next .btn{flex-shrink:0}
-.comparison-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.comparison-panel{margin:0;min-width:0;overflow:hidden;border:1px solid var(--line);border-radius:26px;background:var(--panel)}
-.comparison-art{aspect-ratio:3/2;overflow:hidden}
-.comparison-art img{display:block;width:100%;height:100%;object-fit:cover}
-.comparison-panel figcaption{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 22px}
-.comparison-panel figcaption strong{font-size:1.2rem}
-.comparison-panel figcaption span{color:var(--muted);font-size:.88rem;text-align:right}
-.comparison-disclaimer{color:var(--muted);font-size:.9rem;max-width:900px;margin:20px 0}
-.comparison-disclaimer strong{color:var(--silver)}
-.comparison-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
 @media(max-width:960px){.booking-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:620px){.booking-steps,.comparison-grid{grid-template-columns:1fr}.booking-next{flex-direction:column;align-items:stretch;padding:22px}.comparison-cta .btn,.booking-next .btn{width:100%}}
+@media(max-width:620px){.booking-steps{grid-template-columns:1fr}.booking-next{flex-direction:column;align-items:stretch;padding:22px}.booking-next .btn{width:100%}}
