@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Request an Auto Detailing Quote | Details by Jazz Oahu</title>
+  <meta name="description" content="Request a mobile detailing quote from Details by Jazz. Share your vehicle, condition, service and West Oahu neighborhood, then send the details by text." />
+  <link rel="canonical" href="https://detailsbyjazz.com/quote.html" />
+  <link rel="stylesheet" href="style.css?v=quote-form-1" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=4" />
+  <script src="quote.js?v=1" defer></script>
+</head>
+<body>
+<header class="topbar"><div class="container nav">
+  <a class="brand" href="index.html"><strong>Details by Jazz</strong><span>Mobile Detailing Oahu</span></a>
+  <nav class="nav-links"><a href="services.html">Services</a><a href="service-areas.html">Service Areas</a><a href="faq.html">FAQ</a><a class="btn btn-primary" href="tel:8083843052">Call Now</a></nav>
+</div></header>
+<main>
+<section class="section quote-hero" aria-labelledby="quote-title"><div class="container quote-heading">
+  <span class="eyebrow">An easier way to get started</span>
+  <h1 id="quote-title">Tell Me About Your Car.</h1>
+  <p class="lead">Answer a few quick questions and I'll have the details I need to recommend the right service. Your answers become a ready-to-send text directly to me.</p>
+  <div class="quote-assurances"><span>About a minute to complete</span><span>No account required</span><span>No obligation to book</span></div>
+</div></section>
+<section class="section quote-main-section" aria-labelledby="quote-form-title"><div class="container quote-layout">
+  <form class="card quote-form" id="quote-form" novalidate>
+    <div class="quote-form-head"><span class="quote-step-label">YOUR VEHICLE</span><h2 id="quote-form-title">The Details</h2><p>Just the basics. I'll follow up by text after you send your message.</p></div>
+    <div class="quote-field-row">
+      <div class="quote-field"><label for="quote-year">Vehicle year <span aria-hidden="true">*</span></label><input id="quote-year" name="year" type="text" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" placeholder="e.g. 2022" autocomplete="off" required /></div>
+      <div class="quote-field"><label for="quote-make">Make <span aria-hidden="true">*</span></label><input id="quote-make" name="make" type="text" maxlength="40" placeholder="e.g. Tesla" required /></div>
+    </div>
+    <div class="quote-field"><label for="quote-model">Model <span aria-hidden="true">*</span></label><input id="quote-model" name="model" type="text" maxlength="50" placeholder="e.g. Model Y" required /></div>
+    <div class="quote-divider"></div>
+    <span class="quote-step-label">WHAT YOU NEED</span>
+    <div class="quote-field"><label for="quote-service">Interested in <span aria-hidden="true">*</span></label>
+      <select id="quote-service" name="service" required>
+        <option value="">Choose a service</option>
+        <option>Premium Inside &amp; Out</option><option>Basic Inside &amp; Out</option><option>Monthly Maintenance</option><option>Not sure — recommend a service</option>
+      </select>
+    </div>
+    <div class="quote-field"><label for="quote-condition">Current vehicle condition <span aria-hidden="true">*</span></label>
+      <select id="quote-condition" name="condition" required>
+        <option value="">Choose the closest match</option>
+        <option>Light — regularly cleaned</option>
+        <option>Moderate — everyday buildup</option>
+        <option>Heavy — needs a deeper reset</option>
+        <option>Not sure</option>
+      </select>
+    </div>
+    <div class="quote-field"><label for="quote-location">Neighborhood <span aria-hidden="true">*</span></label>
+      <select id="quote-location" name="location" required>
+        <option value="">Select your area</option>
+        <option>Kapolei</option><option>Makakilo</option><option>Ewa Beach</option><option>Ko Olina</option>
+        <option>Waipahu</option><option>Pearl City</option><option>Honolulu</option><option>Other Oahu area</option>
+      </select>
+    </div>
+    <div class="quote-field" id="quote-other-location-field" hidden><label for="quote-other-location">Your neighborhood <span aria-hidden="true">*</span></label><input id="quote-other-location" name="otherLocation" type="text" maxlength="70" placeholder="e.g. Mililani" /></div>
+    <div class="quote-field"><label for="quote-notes">Anything you'd like me to know? <span class="quote-optional">Optional</span></label>
+      <textarea id="quote-notes" name="notes" rows="3" maxlength="300" placeholder="Pet hair, beach sand, stains, preferred days, or special requests"></textarea>
+    </div>
+    <p class="quote-required">* Required fields. No information is sent until you choose Send in your messaging app.</p>
+    <button class="btn btn-primary quote-submit" id="quote-send" type="submit">Review &amp; Send Text <span aria-hidden="true">→</span></button>
+    <p class="quote-submit-note" id="quote-status" role="status" aria-live="polite">Opens your messaging app with your details filled in. You can review them before sending.</p>
+  </form>
+  <aside class="quote-aside" aria-label="Your request preview">
+    <div class="card quote-preview-card">
+      <span class="quote-step-label">YOUR MESSAGE PREVIEW</span>
+      <h2>Know Exactly What You're Sending.</h2>
+      <p>This text will be addressed to <strong>808-384-3052</strong>. Your message isn't submitted on this page.</p>
+      <div class="quote-message" id="quote-preview" aria-live="polite">Hi Jazz! I'd like a detailing quote.&#10;&#10;Vehicle: [Year] [Make] [Model]&#10;Service: [Choose a service]&#10;Condition: [Choose condition]&#10;Location: [Choose neighborhood]</div>
+      <button class="btn btn-secondary quote-copy" id="quote-copy" type="button">Copy Message Instead</button>
+      <p class="quote-copy-note" id="quote-copy-status" role="status" aria-live="polite">On a computer? Copy your request and send it from your preferred messaging app.</p>
+    </div>
+    <div class="quote-help">
+      <h3>Photos are welcome.</h3>
+      <p>After the text opens, you can attach a couple of photos of your vehicle or problem areas. They help me give a more accurate recommendation.</p>
+      <h3>Prefer to reach out directly?</h3>
+      <p>Text <a class="text-link" href="sms:+18083843052">808-384-3052</a>, or <a class="text-link" href="tel:+18083843052">call me</a>. No form required.</p>
+      <p class="quote-region-note">Focused on Kapolei, Ewa Beach, Makakilo and nearby West Oahu. Other areas may depend on availability.</p>
+    </div>
+  </aside>
+</div></section>
+</main>
+<footer><div class="container footer-grid"><div><strong>Details by Jazz</strong><br>Mobile Detailing Oahu</div><div><a href="tel:8083843052">808-384-3052</a><br><a href="https://www.instagram.com/detailsbyjazz/" target="_blank" rel="noopener noreferrer">@detailsbyjazz</a></div><div>Kapolei • Ewa Beach • Honolulu • Select Oahu Areas</div></div></footer>
+</body>
+</html>
