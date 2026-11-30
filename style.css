@@ -197,3 +197,27 @@ footer{padding:38px 0;color:var(--muted);border-top:1px solid var(--line);font-s
 @media(max-width:960px){.services-detail-grid{grid-template-columns:1fr 1fr}.services-detail-grid .service-package:last-child{grid-column:1/-1}}
 @media(max-width:860px){.service-booking-layout{grid-template-columns:1fr;gap:20px}}
 @media(max-width:620px){.services-detail-grid{grid-template-columns:1fr}.services-detail-grid .service-package:last-child{grid-column:auto}.service-package h3{font-size:1.45rem}.service-booking-steps li{padding-right:8px}}
+
+/* Premium Inside & Out detail page */
+.premium-inclusion-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.premium-inclusion-card{min-width:0;padding:32px}
+.premium-inclusion-label{display:block;color:#80cbff;letter-spacing:.09em;text-transform:uppercase;font-weight:800;font-size:.76rem;margin-bottom:24px}
+.premium-inclusion-card h3{font-size:1.65rem}
+.premium-inclusion-card p{margin:0 0 20px}
+.premium-inclusion-card ul{margin:0;padding-left:19px}
+.premium-inclusion-card li{margin:7px 0}
+.premium-scope-note{color:var(--muted);font-size:.9rem;margin:20px 0 0;max-width:900px}
+.premium-why-layout{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.premium-why-layout>div>p{color:var(--muted)}
+.premium-why-points{border-top:1px solid var(--line)}
+.premium-why-points>div{padding:22px 4px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:5px}
+.premium-why-points strong{font-size:1.15rem}
+.premium-why-points span{color:var(--muted)}
+.premium-pricing-panel{display:grid;grid-template-columns:1.2fr .8fr;gap:38px;align-items:center;padding:40px;background:linear-gradient(125deg,rgba(27,152,232,.17),rgba(255,255,255,.025));border:1px solid rgba(88,172,231,.35);border-radius:28px}
+.premium-pricing-panel>div>p{color:var(--muted);margin-bottom:0}
+.premium-pricing-aside{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.premium-price{font-size:clamp(2rem,4vw,3.1rem);font-weight:800;letter-spacing:-.055em;color:var(--text);line-height:1.1}
+.premium-price-caption{color:var(--muted);font-size:.85rem}
+.premium-pricing-aside .btn{margin-top:8px}
+@media(max-width:860px){.premium-inclusion-grid,.premium-why-layout,.premium-pricing-panel{grid-template-columns:1fr}.premium-why-layout{gap:24px}}
+@media(max-width:520px){.premium-inclusion-card{padding:24px}.premium-pricing-panel{padding:25px}.premium-pricing-aside .btn{width:100%}}
