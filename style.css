@@ -151,3 +151,33 @@ footer{padding:38px 0;color:var(--muted);border-top:1px solid var(--line);font-s
   .hybrid-featured-body{flex-direction:column;align-items:flex-start;gap:22px}
   .hybrid-featured-link{white-space:normal}
 }
+
+/* Dedicated Services page: distinct portfolio hero and richer service explanations */
+.services-hero-card{
+  background:
+    linear-gradient(180deg,rgba(5,7,11,.08),rgba(5,7,11,.40)),
+    url('images/porsche.jpeg') center/cover no-repeat;
+}
+.services-detail-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.service-package{min-width:0;display:flex;flex-direction:column}
+.service-package-premium{border-color:rgba(27,152,232,.65);background:linear-gradient(160deg,rgba(27,152,232,.17),rgba(255,255,255,.025))}
+.service-package-top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:22px}
+.service-package-index{font-size:.74rem;text-transform:uppercase;letter-spacing:.1em;color:#80cbff;font-weight:800}
+.service-package h3{font-size:1.6rem;letter-spacing:-.03em}
+.service-package p{margin:0 0 19px}
+.service-package h4{font-size:.82rem;color:var(--silver);text-transform:uppercase;letter-spacing:.07em;margin:0 0 10px}
+.service-package ul{padding-left:19px;margin:0 0 28px}
+.service-package li{margin-bottom:7px}
+.service-package-action{width:100%;text-align:center;margin-top:auto}
+.services-pricing-note{margin:21px 0 0;font-size:.9rem;color:var(--muted);max-width:920px}
+.service-guidance .card h3{font-size:1.3rem}
+.service-guidance .card strong{color:var(--silver)}
+.service-booking-layout{display:grid;grid-template-columns:.95fr 1.05fr;gap:44px;align-items:start}
+.service-booking-layout>div>p{color:var(--muted);max-width:490px}
+.service-booking-steps{counter-reset:service-steps;list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+.service-booking-steps li{counter-increment:service-steps;position:relative;padding:23px 0 23px 52px;border-bottom:1px solid var(--line);color:var(--muted)}
+.service-booking-steps li::before{content:"0" counter(service-steps);position:absolute;left:0;top:22px;color:#80cbff;font-weight:800}
+.service-booking-steps strong{color:var(--text)}
+@media(max-width:960px){.services-detail-grid{grid-template-columns:1fr 1fr}.services-detail-grid .service-package:last-child{grid-column:1/-1}}
+@media(max-width:860px){.service-booking-layout{grid-template-columns:1fr;gap:20px}}
+@media(max-width:620px){.services-detail-grid{grid-template-columns:1fr}.services-detail-grid .service-package:last-child{grid-column:auto}.service-package h3{font-size:1.45rem}.service-booking-steps li{padding-right:8px}}
