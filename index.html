@@ -75,20 +75,16 @@
       </div>
       <p>See examples of vehicles I've worked on around Oahu. Every detail is approached with care, whether it's a one-time reset or ongoing maintenance.</p>
     </div>
-    <div class="work-slideshow" aria-label="Details by Jazz previous work slideshow">
-      <div class="work-viewport" id="work-viewport" tabindex="0" aria-label="Previous work images; swipe or use the arrows">
-        <div class="work-slide" role="group" aria-roledescription="slide" aria-label="1 of 6"><img src="images/IMG_2620.JPEG" alt="Vehicle detailing portfolio photograph" loading="lazy" decoding="async"></div>
-        <div class="work-slide" role="group" aria-roledescription="slide" aria-label="2 of 6"><img src="images/IMG_3679.JPEG" alt="Completed detailing work" loading="lazy" decoding="async"></div>
-        <div class="work-slide" role="group" aria-roledescription="slide" aria-label="3 of 6"><img src="images/IMG_4458.JPEG" alt="Detailed vehicle finish" loading="lazy" decoding="async"></div>
-        <div class="work-slide" role="group" aria-roledescription="slide" aria-label="4 of 6"><img src="images/porsche.jpeg" alt="Porsche detailing portfolio photograph" loading="lazy" decoding="async"></div>
-        <div class="work-slide" role="group" aria-roledescription="slide" aria-label="5 of 6"><img src="images/slideshow10.JPEG" alt="Vehicle detailing work example" loading="lazy" decoding="async"></div>
-        <div class="work-slide" role="group" aria-roledescription="slide" aria-label="6 of 6"><img src="images/slideshow11.JPEG" alt="Additional detailing portfolio example" loading="lazy" decoding="async"></div>
+    <div class="work-slideshow instagram-reels-showcase" aria-label="Details by Jazz Instagram Reels slideshow">
+      <div class="instagram-reel-stage">
+        <iframe id="featured-instagram-reel" title="Details by Jazz Instagram Reel 1 of 6" src="https://www.instagram.com/reel/DfnnDL2vZUl/embed/" loading="lazy" allowfullscreen allow="encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
       </div>
-      <div class="work-slide-controls">
-        <button class="work-arrow" type="button" id="work-prev" aria-label="Previous portfolio photo">&#8592;</button>
+      <div class="work-slide-controls" aria-label="Choose an Instagram Reel">
+        <button class="work-arrow" type="button" id="work-prev" aria-label="Previous Instagram Reel">&#8592;</button>
         <span class="work-count" id="work-count" aria-live="polite">1 / 6</span>
-        <button class="work-arrow" type="button" id="work-next" aria-label="Next portfolio photo">&#8594;</button>
+        <button class="work-arrow" type="button" id="work-next" aria-label="Next Instagram Reel">&#8594;</button>
       </div>
+      <p class="instagram-reel-fallback">Having trouble viewing the video? <a class="text-link" id="reel-original" href="https://www.instagram.com/reel/DfnnDL2vZUl/" target="_blank" rel="noopener noreferrer">Open this Reel on Instagram</a>.</p>
     </div>
     <div class="work-footer">
       <p><strong>Want to see more?</strong> Follow along for recent details, finished vehicles and updates.</p>
@@ -114,31 +110,22 @@
 </footer>
 <script>
 (() => {
-  const viewport = document.getElementById('work-viewport');
-  if (!viewport) return;
-  const slides = [...viewport.querySelectorAll('.work-slide')];
-  const count = document.getElementById('work-count');
+  const ids = ["DfnnDL2vZUl","Dflyk1fM3a1","Dd8HH1fg3LG","Dd5abq2OuEf","DYt0bSOgV34","DYu0w4ePXXf"];
+  const frame = document.getElementById('featured-instagram-reel');
+  const counter = document.getElementById('work-count');
+  const original = document.getElementById('reel-original');
+  if (!frame || !counter || !original) return;
   let current = 0;
-  function goTo(index) {
-    current = (index + slides.length) % slides.length;
-    viewport.scrollTo({left: slides[current].offsetLeft - slides[0].offsetLeft, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
-    count.textContent = (current + 1) + ' / ' + slides.length;
+  function showReel(next) {
+    current = (next + ids.length) % ids.length;
+    const url = 'https://www.instagram.com/reel/' + ids[current] + '/';
+    frame.src = url + 'embed/';
+    frame.title = 'Details by Jazz Instagram Reel ' + (current + 1) + ' of ' + ids.length;
+    original.href = url;
+    counter.textContent = (current + 1) + ' / ' + ids.length;
   }
-  document.getElementById('work-prev').addEventListener('click', () => goTo(current - 1));
-  document.getElementById('work-next').addEventListener('click', () => goTo(current + 1));
-  viewport.addEventListener('scroll', () => {
-    const newIndex = Math.min(slides.length - 1, Math.max(0, Math.round(viewport.scrollLeft / viewport.clientWidth)));
-    if (newIndex !== current) {
-      current = newIndex;
-      count.textContent = (current + 1) + ' / ' + slides.length;
-    }
-  }, {passive:true});
-  viewport.addEventListener('keydown', (event) => {
-    if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') {
-      event.preventDefault();
-      goTo(current + (event.key === 'ArrowRight' ? 1 : -1));
-    }
-  });
+  document.getElementById('work-prev').addEventListener('click', () => showReel(current - 1));
+  document.getElementById('work-next').addEventListener('click', () => showReel(current + 1));
 })();
 </script>
 </body>
