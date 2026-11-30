@@ -75,13 +75,20 @@
       </div>
       <p>See examples of vehicles I've worked on around Oahu. Every detail is approached with care, whether it's a one-time reset or ongoing maintenance.</p>
     </div>
-    <div class="work-gallery">
-      <a class="work-photo" href="https://www.instagram.com/detailsbyjazz/" target="_blank" rel="noopener noreferrer" aria-label="See more detailing photos on Instagram"><img src="images/IMG_2620.JPEG" alt="Photo from the Details by Jazz vehicle detailing portfolio" loading="lazy" decoding="async"></a>
-      <a class="work-photo" href="https://www.instagram.com/detailsbyjazz/" target="_blank" rel="noopener noreferrer" aria-label="See more detailing photos on Instagram"><img src="images/IMG_3679.JPEG" alt="Completed vehicle work photographed by Details by Jazz" loading="lazy" decoding="async"></a>
-      <a class="work-photo" href="https://www.instagram.com/detailsbyjazz/" target="_blank" rel="noopener noreferrer" aria-label="See more detailing photos on Instagram"><img src="images/IMG_4458.JPEG" alt="Vehicle detailing portfolio image from Details by Jazz" loading="lazy" decoding="async"></a>
-      <a class="work-photo" href="https://www.instagram.com/detailsbyjazz/" target="_blank" rel="noopener noreferrer" aria-label="See more detailing photos on Instagram"><img src="images/porsche.jpeg" alt="Porsche in the Details by Jazz portfolio" loading="lazy" decoding="async"></a>
-      <a class="work-photo" href="https://www.instagram.com/detailsbyjazz/" target="_blank" rel="noopener noreferrer" aria-label="See more detailing photos on Instagram"><img src="images/slideshow10.JPEG" alt="Details by Jazz detailing photography" loading="lazy" decoding="async"></a>
-      <a class="work-photo" href="https://www.instagram.com/detailsbyjazz/" target="_blank" rel="noopener noreferrer" aria-label="See more detailing photos on Instagram"><img src="images/slideshow11.JPEG" alt="Additional example from the Details by Jazz portfolio" loading="lazy" decoding="async"></a>
+    <div class="work-slideshow" aria-label="Details by Jazz previous work slideshow">
+      <div class="work-viewport" id="work-viewport" tabindex="0" aria-label="Previous work images; swipe or use the arrows">
+        <div class="work-slide" role="group" aria-roledescription="slide" aria-label="1 of 6"><img src="images/IMG_2620.JPEG" alt="Vehicle detailing portfolio photograph" loading="lazy" decoding="async"></div>
+        <div class="work-slide" role="group" aria-roledescription="slide" aria-label="2 of 6"><img src="images/IMG_3679.JPEG" alt="Completed detailing work" loading="lazy" decoding="async"></div>
+        <div class="work-slide" role="group" aria-roledescription="slide" aria-label="3 of 6"><img src="images/IMG_4458.JPEG" alt="Detailed vehicle finish" loading="lazy" decoding="async"></div>
+        <div class="work-slide" role="group" aria-roledescription="slide" aria-label="4 of 6"><img src="images/porsche.jpeg" alt="Porsche detailing portfolio photograph" loading="lazy" decoding="async"></div>
+        <div class="work-slide" role="group" aria-roledescription="slide" aria-label="5 of 6"><img src="images/slideshow10.JPEG" alt="Vehicle detailing work example" loading="lazy" decoding="async"></div>
+        <div class="work-slide" role="group" aria-roledescription="slide" aria-label="6 of 6"><img src="images/slideshow11.JPEG" alt="Additional detailing portfolio example" loading="lazy" decoding="async"></div>
+      </div>
+      <div class="work-slide-controls">
+        <button class="work-arrow" type="button" id="work-prev" aria-label="Previous portfolio photo">&#8592;</button>
+        <span class="work-count" id="work-count" aria-live="polite">1 / 6</span>
+        <button class="work-arrow" type="button" id="work-next" aria-label="Next portfolio photo">&#8594;</button>
+      </div>
     </div>
     <div class="work-footer">
       <p><strong>Want to see more?</strong> Follow along for recent details, finished vehicles and updates.</p>
@@ -105,5 +112,34 @@
     <div>Kapolei • Ewa Beach • Honolulu • Select Oahu Areas</div>
   </div>
 </footer>
+<script>
+(() => {
+  const viewport = document.getElementById('work-viewport');
+  if (!viewport) return;
+  const slides = [...viewport.querySelectorAll('.work-slide')];
+  const count = document.getElementById('work-count');
+  let current = 0;
+  function goTo(index) {
+    current = (index + slides.length) % slides.length;
+    viewport.scrollTo({left: slides[current].offsetLeft - slides[0].offsetLeft, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
+    count.textContent = (current + 1) + ' / ' + slides.length;
+  }
+  document.getElementById('work-prev').addEventListener('click', () => goTo(current - 1));
+  document.getElementById('work-next').addEventListener('click', () => goTo(current + 1));
+  viewport.addEventListener('scroll', () => {
+    const newIndex = Math.min(slides.length - 1, Math.max(0, Math.round(viewport.scrollLeft / viewport.clientWidth)));
+    if (newIndex !== current) {
+      current = newIndex;
+      count.textContent = (current + 1) + ' / ' + slides.length;
+    }
+  }, {passive:true});
+  viewport.addEventListener('keydown', (event) => {
+    if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') {
+      event.preventDefault();
+      goTo(current + (event.key === 'ArrowRight' ? 1 : -1));
+    }
+  });
+})();
+</script>
 </body>
 </html>
