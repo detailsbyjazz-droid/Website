@@ -67,3 +67,10 @@ footer{padding:38px 0;color:var(--muted);border-top:1px solid var(--line);font-s
 .work-count{color:var(--muted);font-weight:700;font-variant-numeric:tabular-nums;min-width:56px;text-align:center}
 @media(max-width:520px){.work-slide{height:260px}.work-viewport{border-radius:16px}}
 @media(prefers-reduced-motion:reduce){.work-viewport{scroll-behavior:auto}}
+
+/* Compact Instagram Reel embed viewer: one loaded Reel at a time */
+.instagram-reels-showcase{width:min(100%,420px)}
+.instagram-reel-stage{height:610px;width:100%;display:flex;align-items:stretch;justify-content:center;overflow:hidden;background:#080d15;border-radius:20px;border:1px solid var(--line)}
+.instagram-reel-stage iframe{display:block;width:100%;height:100%;border:0;background:#fff}
+.instagram-reel-fallback{text-align:center;color:var(--muted);font-size:.875rem;margin:12px 0 0}
+@media(max-width:520px){.instagram-reel-stage{height:560px;border-radius:15px}}
