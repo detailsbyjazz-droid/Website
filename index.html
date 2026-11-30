@@ -116,7 +116,7 @@
 (() => {
   const viewport = document.getElementById('work-viewport');
   if (!viewport) return;
-  const slides = [...viewport.querySelectorAll('.work-slide')];
+  let slides = [...viewport.querySelectorAll('.work-slide')];
   const count = document.getElementById('work-count');
   let current = 0;
   function goTo(index) {
@@ -133,6 +133,44 @@
       count.textContent = (current + 1) + ' / ' + slides.length;
     }
   }, {passive:true});
+  // The pre-existing portfolio remains visible if the live feed is not configured.
+  fetch('instagram-feed.json', {cache:'no-cache'})
+    .then(response => {
+      if (!response.ok) throw new Error('Instagram snapshot unavailable');
+      return response.json();
+    })
+    .then(data => {
+      if (!data || !Array.isArray(data.items) || !data.items.length) return;
+      const valid = data.items.filter(item =>
+        typeof item.image === 'string' && /^images\\/instagram-feed\\/photo-[1-8]\\.(jpg|png|webp)$/.test(item.image) &&
+        typeof item.post_url === 'string' && /^https:\\/\\/(www\\.)?instagram\\.com\\//.test(item.post_url)
+      );
+      if (!valid.length) return;
+      const fragment = document.createDocumentFragment();
+      valid.forEach((item, index) => {
+        const link = document.createElement('a');
+        link.className = 'work-slide';
+        link.href = item.post_url;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.setAttribute('role','group');
+        link.setAttribute('aria-roledescription','slide');
+        link.setAttribute('aria-label', (index + 1) + ' of ' + valid.length + ', open on Instagram');
+        const photo = document.createElement('img');
+        photo.src = item.image;
+        photo.alt = typeof item.alt === 'string' ? item.alt : 'Details by Jazz Instagram work';
+        photo.loading = 'lazy';
+        photo.decoding = 'async';
+        link.appendChild(photo);
+        fragment.appendChild(link);
+      });
+      viewport.replaceChildren(fragment);
+      slides = [...viewport.querySelectorAll('.work-slide')];
+      current = 0;
+      viewport.scrollLeft = 0;
+      count.textContent = '1 / ' + slides.length;
+    })
+    .catch(() => {/* Keep the existing portfolio if feed sync is unavailable. */});
   viewport.addEventListener('keydown', (event) => {
     if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') {
       event.preventDefault();
