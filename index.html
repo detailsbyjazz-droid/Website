@@ -141,10 +141,16 @@
     })
     .then(data => {
       if (!data || !Array.isArray(data.items) || !data.items.length) return;
-      const valid = data.items.filter(item =>
-        typeof item.image === 'string' && /^images\\/instagram-feed\\/photo-[1-8]\\.(jpg|png|webp)$/.test(item.image) &&
-        typeof item.post_url === 'string' && /^https:\\/\\/(www\\.)?instagram\\.com\\//.test(item.post_url)
-      );
+      const valid = data.items.filter(item => {
+        if (typeof item.image !== 'string' || typeof item.post_url !== 'string') return false;
+        const imageParts = item.image.split('/');
+        if (imageParts.length !== 3 || imageParts[0] !== 'images' || imageParts[1] !== 'instagram-feed') return false;
+        if (!/^photo-[1-8]\\.(jpg|png|webp)$/.test(imageParts[2])) return false;
+        try {
+          const url = new URL(item.post_url);
+          return url.protocol === 'https:' && (url.hostname === 'instagram.com' || url.hostname === 'www.instagram.com');
+        } catch (_) { return false; }
+      });
       if (!valid.length) return;
       const fragment = document.createDocumentFragment();
       valid.forEach((item, index) => {
