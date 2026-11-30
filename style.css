@@ -74,3 +74,21 @@ footer{padding:38px 0;color:var(--muted);border-top:1px solid var(--line);font-s
 .instagram-reel-stage iframe{display:block;width:100% !important;height:820px !important;min-height:820px !important;max-width:100%;border:0;background:#fff;border-radius:18px}
 .instagram-reel-fallback{text-align:center;color:var(--muted);font-size:.875rem;margin:12px 0 0}
 @media(max-width:520px){.instagram-reels-showcase{width:100%}.instagram-reel-stage{height:760px;min-height:760px;border-radius:15px}.instagram-reel-stage iframe{height:760px !important;min-height:760px !important;border-radius:13px}}
+
+/* About Jazz and service philosophy */
+.about-jazz-section{padding-top:70px}
+.about-jazz-intro{display:grid;grid-template-columns: minmax(0,.85fr) minmax(0,1.15fr);gap:40px;align-items:start;margin-bottom:30px}
+.about-jazz-copy{max-width:670px;color:var(--muted);font-size:1.04rem}
+.about-jazz-copy p:first-child{margin-top:0}
+.about-jazz-copy p:last-child{margin-bottom:0}
+.service-values-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.service-value{min-width:0}
+.service-value-number{display:block;margin-bottom:20px;color:#76c7ff;font-size:.78rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase}
+.service-value h3{font-size:1.5rem}
+.service-value p{margin-bottom:0}
+.about-jazz-next{display:flex;align-items:center;justify-content:space-between;gap:28px;margin-top:22px;padding:28px 32px;border:1px solid var(--line);border-radius:24px;background:rgba(27,152,232,.07)}
+.about-jazz-next h3{margin-bottom:8px}
+.about-jazz-next p{color:var(--muted);margin:0;max-width:650px}
+.about-jazz-next .btn{flex-shrink:0}
+@media(max-width:860px){.about-jazz-intro{grid-template-columns:1fr;gap:14px}.about-jazz-next{flex-direction:column;align-items:flex-start}}
+@media(max-width:600px){.service-values-grid{grid-template-columns:1fr}.about-jazz-next{padding:24px}.about-jazz-next .btn{width:100%}}
