@@ -242,3 +242,14 @@ footer{padding:38px 0;color:var(--muted);border-top:1px solid var(--line);font-s
 .maintenance-process-step p{color:var(--muted)}
 @media(max-width:860px){.maintenance-scope-layout{grid-template-columns:1fr;gap:24px}.maintenance-process-grid{grid-template-columns:1fr}.maintenance-process-step{padding-bottom:0}}
 @media(max-width:620px){.maintenance-benefits-grid{grid-template-columns:1fr}.maintenance-benefit,.maintenance-visit-card{padding:24px}}
+
+/* Premium service hero: the new image overlays the existing image until uploaded. */
+.premium-detail-hero-card{
+  background-image:
+    linear-gradient(180deg,rgba(5,7,11,.08),rgba(5,7,11,.24)),
+    url('images/premium-inside-out-hero.webp'),
+    url('images/tesla-image.png');
+  background-position:center,center,center;
+  background-size:cover,cover,cover;
+  background-repeat:no-repeat;
+}
