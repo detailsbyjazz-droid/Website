@@ -141,3 +141,13 @@ footer{padding:38px 0;color:var(--muted);border-top:1px solid var(--line);font-s
 @media(max-width:760px){.hybrid-featured-body{align-items:start;flex-direction:column;gap:24px}.hybrid-featured-link{white-space:normal}}
 @media(max-width:520px){.hybrid-services-intro{margin-bottom:24px}.hybrid-featured-service{padding:25px 23px;border-radius:22px}.hybrid-featured-body{margin-top:24px}.hybrid-service-row{grid-template-columns:32px minmax(0,1fr) 22px;gap:12px;padding:23px 4px}.hybrid-service-row:hover{padding-left:8px;padding-right:8px}.hybrid-service-text strong{font-size:1.16rem}.hybrid-service-text>span{font-size:.87rem}}
 @media(prefers-reduced-motion:reduce){.hybrid-featured-service,.hybrid-service-row,.hybrid-service-arrow{transition:none}.hybrid-featured-service:hover{transform:none}}
+
+/* Keep featured service copy and action aligned at intermediate viewport widths. */
+.hybrid-featured-body>div{flex:1 1 0;min-width:0}
+.hybrid-featured-link{position:relative;z-index:1}
+.hybrid-service-row{min-width:0}
+.hybrid-service-text{overflow-wrap:anywhere}
+@media(max-width:960px){
+  .hybrid-featured-body{flex-direction:column;align-items:flex-start;gap:22px}
+  .hybrid-featured-link{white-space:normal}
+}
