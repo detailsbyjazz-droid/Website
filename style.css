@@ -154,9 +154,25 @@ footer{padding:38px 0;color:var(--muted);border-top:1px solid var(--line);font-s
 
 /* Dedicated Services page: distinct portfolio hero and richer service explanations */
 .services-hero-card{
-  background:
-    linear-gradient(180deg,rgba(5,7,11,.08),rgba(5,7,11,.40)),
-    url('images/porsche.jpeg') center/cover no-repeat;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+  min-width:0;
+  padding:14px;
+  background:radial-gradient(ellipse at 50% 68%,rgba(30,71,110,.44),rgba(5,7,11,.12) 62%,rgba(5,7,11,.05) 100%);
+}
+.services-hero-car{
+  display:block;
+  width:100%;
+  height:auto;
+  max-height:440px;
+  object-fit:contain;
+  filter:drop-shadow(0 24px 23px rgba(0,0,0,.55));
+}
+@media(max-width:860px){
+  .services-hero-card{min-height:280px;padding:10px}
+  .services-hero-car{max-height:360px}
 }
 .services-detail-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
 .service-package{min-width:0;display:flex;flex-direction:column}
