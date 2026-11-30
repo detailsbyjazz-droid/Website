@@ -253,3 +253,28 @@ footer{padding:38px 0;color:var(--muted);border-top:1px solid var(--line);font-s
   background-size:cover,cover,cover;
   background-repeat:no-repeat;
 }
+
+/* Tesla and EV service page */
+.ev-hero-card{min-width:0;overflow:hidden;background:linear-gradient(155deg,#12283c,#07111b);display:flex;align-items:center;justify-content:center}
+.ev-hero-card img{display:block;width:100%;height:440px;object-fit:cover;object-position:center;border-radius:31px}
+.ev-hero-footnote{font-size:.86rem;color:var(--muted);margin-top:21px}
+.ev-value-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.ev-value-card{min-width:0;display:flex;flex-direction:column}
+.ev-index{display:block;font-size:.77rem;letter-spacing:.09em;color:#80cbff;text-transform:uppercase;font-weight:800;margin-bottom:25px}
+.ev-value-card h3,.ev-package-card h3{font-size:1.45rem}
+.ev-value-card p{margin-bottom:0}
+.ev-split{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
+.ev-split>div>p{color:var(--muted)}
+.ev-surface-card ul{padding-left:20px;margin:0}
+.ev-surface-card li{margin:10px 0}
+.ev-small-note{font-size:.9rem;color:var(--muted)}
+.ev-package-card{display:flex;flex-direction:column;min-width:0}
+.ev-package-featured{background:linear-gradient(160deg,rgba(27,152,232,.17),rgba(255,255,255,.025));border-color:rgba(27,152,232,.55)}
+.ev-package-card ul{padding-left:18px;margin:0 0 24px}
+.ev-package-card .btn{width:100%;margin-top:auto}
+.ev-model-tags{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:22px}
+.ev-model-tags span{padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.045);color:var(--silver);font-size:.88rem}
+.ev-model-list p{margin-bottom:0;font-size:.9rem}
+@media(max-width:960px){.ev-value-grid{grid-template-columns:1fr 1fr}.ev-value-grid .ev-value-card:last-child{grid-column:1/-1}}
+@media(max-width:860px){.ev-split{grid-template-columns:1fr;gap:24px}.ev-hero-card img{height:auto;min-height:280px;max-height:440px}}
+@media(max-width:620px){.ev-value-grid{grid-template-columns:1fr}.ev-value-grid .ev-value-card:last-child{grid-column:auto}.ev-hero-card{min-height:280px}.ev-hero-card img{min-height:280px}}
