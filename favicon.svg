@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Details by Jazz J monogram">
-  <rect width="64" height="64" rx="14" fill="#0b1522"/>
-  <path d="M23 17h23M42 17v22c0 11-6 17-16 17-6 0-11-3-14-8" fill="none" stroke="#f1f5f9" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="53" cy="53" r="5" fill="#1b98e8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Details by Jazz angular J monogram">
+  <rect width="64" height="64" rx="10" fill="#0b1522"/>
+  <path d="M13 12H50V40C50 52 44 58 32 58C22 58 16 53 13 46L22 41C24 46 27 49 33 49C39 49 41 46 41 40V21H13Z" fill="#f1f5f9"/>
+  <rect x="52" y="51" width="7" height="7" fill="#1b98e8"/>
 </svg>
