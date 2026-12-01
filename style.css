@@ -500,3 +500,8 @@ body.homepage{
     transform: translate3d(0, 0, 0);
   }
 }
+
+/* Homepage brand-first hero: minimal surf-inspired Details by Jazz logo */
+.home-hero-card.home-logo-hero{display:flex;align-items:center;justify-content:center;min-width:0;min-height:390px;padding:0;overflow:hidden;background:#04101f;border:1px solid rgba(82,156,218,.23);box-shadow:0 22px 70px rgba(0,0,0,.32)}
+.home-logo-hero img{display:block;width:100%;height:auto;max-height:470px;object-fit:contain}
+@media(max-width:860px){.home-hero-card.home-logo-hero{min-height:0;aspect-ratio:16/9}.home-logo-hero img{max-height:none}}
