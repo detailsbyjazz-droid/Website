@@ -390,3 +390,46 @@ footer{padding:38px 0;color:var(--muted);border-top:1px solid var(--line);font-s
 .service-area-final-cta{padding-top:35px}
 @media(max-width:860px){.service-areas-hero .hero-grid,.service-area-intro-grid,.service-area-extra-layout,.service-area-faq-layout{grid-template-columns:1fr}.service-area-feature-grid{grid-template-columns:1fr 1fr}.service-areas-hero-figure img{height:auto}.service-areas-hero{padding-top:52px}}
 @media(max-width:620px){.service-area-feature-grid{grid-template-columns:1fr}.service-area-feature{padding:24px}.service-areas-hero-figure{border-radius:20px}.service-areas-hero-figure img{height:auto}.service-area-extra-card{padding:24px}}
+
+/* Before You Book guide (replaces thin FAQ page while keeping faq.html URL) */
+.booking-guide-hero{padding:82px 0 65px}
+.booking-guide-hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.booking-guide-hero h1{font-size:clamp(2.6rem,5.7vw,5.15rem)}
+.booking-guide-hero h1 em{font-style:normal;color:#81cfff}
+.booking-guide-quickfacts{display:flex;flex-wrap:wrap;gap:9px 20px;margin-top:25px;color:var(--muted);font-size:.84rem}
+.booking-guide-quickfacts span::before{content:"✓";color:#80cbff;font-weight:800;margin-right:6px}
+.booking-guide-hero-aside{background:linear-gradient(155deg,rgba(27,152,232,.19),rgba(255,255,255,.03));border:1px solid rgba(118,199,255,.28);border-radius:28px;padding:34px;box-shadow:0 24px 75px rgba(0,0,0,.24)}
+.booking-guide-mini,.booking-guide-index{font-size:.75rem;letter-spacing:.12em;font-weight:800;color:#80cbff}
+.booking-guide-journey-step{display:flex;gap:18px;padding:24px 0;border-bottom:1px solid var(--line)}
+.booking-guide-journey-step>span{flex:none;color:#80cbff;font-weight:800}
+.booking-guide-journey-step strong{display:block;margin-bottom:6px}
+.booking-guide-journey-step p{color:var(--muted);margin:0;font-size:.93rem}
+.booking-guide-viewwork{display:inline-block;margin-top:22px}
+.booking-guide-section{padding-top:70px;padding-bottom:70px}
+.booking-guide-packages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
+.booking-guide-package{display:flex;flex-direction:column;min-width:0}
+.booking-guide-package h3{font-size:1.65rem;margin:18px 0 10px}
+.booking-guide-price{color:#80cbff;font-size:1.27rem;display:block;margin-bottom:14px}
+.booking-guide-package p{color:var(--muted)}
+.booking-guide-package ul{padding-left:19px;margin:4px 0 26px;flex:1}
+.booking-guide-package li{margin-bottom:8px}
+.booking-guide-package .btn{width:100%}
+.booking-guide-featured{border-color:rgba(118,199,255,.5);background:linear-gradient(160deg,rgba(27,152,232,.15),rgba(255,255,255,.025))}
+.booking-guide-more{margin-top:14px;text-align:center}
+.booking-guide-smallprint{margin:20px 0 0;color:var(--muted);font-size:.87rem}
+.booking-guide-prep-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:65px;align-items:start}
+.booking-guide-prep-layout>div:first-child>p,.booking-guide-faq-intro p{color:var(--muted)}
+.booking-guide-checklist{border:1px solid var(--line);border-radius:26px;padding:10px 28px;background:rgba(255,255,255,.025)}
+.booking-guide-checklist>div{display:flex;gap:17px;padding:22px 0}
+.booking-guide-checklist>div+div{border-top:1px solid var(--line)}
+.booking-guide-check{display:grid;place-items:center;flex:none;width:32px;height:32px;border-radius:50%;background:rgba(27,152,232,.12);color:#80cbff;font-weight:800}
+.booking-guide-checklist h3{font-size:1.12rem;margin:3px 0 8px}
+.booking-guide-checklist p{color:var(--muted);margin:0}
+.booking-guide-expectations .card{padding:32px}
+.booking-guide-expectations .card h3{font-size:1.5rem;margin-top:15px}
+.booking-guide-faq-layout{display:grid;grid-template-columns:.72fr 1.28fr;gap:48px}
+.booking-guide-faq .faq,.booking-guide-faq details{max-width:100%}
+.booking-guide-faq details[open]{border-color:rgba(118,199,255,.3)}
+.booking-guide-end{padding-top:42px}
+@media(max-width:900px){.booking-guide-hero-grid,.booking-guide-prep-layout,.booking-guide-faq-layout{grid-template-columns:1fr;gap:26px}.booking-guide-packages{grid-template-columns:repeat(2,minmax(0,1fr))}.booking-guide-packages .booking-guide-package:last-child{grid-column:1/-1}}
+@media(max-width:620px){.booking-guide-hero{padding:58px 0 28px}.booking-guide-hero-aside{padding:24px}.booking-guide-packages{grid-template-columns:1fr}.booking-guide-packages .booking-guide-package:last-child{grid-column:auto}.booking-guide-section{padding:48px 0}.booking-guide-checklist{padding:8px 19px}.booking-guide-expectations .card{padding:24px}}
