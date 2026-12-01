@@ -369,8 +369,8 @@ footer{padding:38px 0;color:var(--muted);border-top:1px solid var(--line);font-s
 .service-areas-hero-copy .lead strong{color:var(--text)}
 .service-area-hero-note{font-size:.84rem;margin-top:22px;color:var(--silver)!important}
 .service-areas-hero-figure{position:relative;margin:0;overflow:hidden;border-radius:30px;border:1px solid rgba(118,199,255,.23);background:#071c30;box-shadow:0 24px 70px rgba(0,0,0,.45)}
-.service-areas-hero-figure img{display:block;width:100%;height:100%;min-height:435px;object-fit:cover}
-.service-areas-hero-figure figcaption{position:absolute;bottom:0;left:0;right:0;padding:36px 19px 15px;background:linear-gradient(transparent,rgba(0,0,0,.8));color:#e3eaf2;font-size:.76rem}
+.service-areas-hero-figure{display:flex;align-items:center;justify-content:center}
+.service-areas-hero-figure img{display:block;width:100%;height:auto;object-fit:contain;object-position:center center}
 .service-area-intro{padding-top:32px}
 .service-area-intro-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px}
 .service-area-intro-grid p,.service-area-extra-layout p,.service-area-faq-layout>div>p{color:var(--muted)}
@@ -388,5 +388,5 @@ footer{padding:38px 0;color:var(--muted);border-top:1px solid var(--line);font-s
 .service-area-card-icon{display:inline-block;margin-bottom:24px;font-weight:800;letter-spacing:.1em;color:#80cbff}
 .service-area-faq-layout{display:grid;grid-template-columns:.68fr 1.32fr;gap:44px}
 .service-area-final-cta{padding-top:35px}
-@media(max-width:860px){.service-areas-hero .hero-grid,.service-area-intro-grid,.service-area-extra-layout,.service-area-faq-layout{grid-template-columns:1fr}.service-area-feature-grid{grid-template-columns:1fr 1fr}.service-areas-hero-figure img{min-height:310px;max-height:480px}.service-areas-hero{padding-top:52px}}
-@media(max-width:620px){.service-area-feature-grid{grid-template-columns:1fr}.service-area-feature{padding:24px}.service-areas-hero-figure{border-radius:20px}.service-areas-hero-figure img{min-height:260px}.service-area-extra-card{padding:24px}}
+@media(max-width:860px){.service-areas-hero .hero-grid,.service-area-intro-grid,.service-area-extra-layout,.service-area-faq-layout{grid-template-columns:1fr}.service-area-feature-grid{grid-template-columns:1fr 1fr}.service-areas-hero-figure img{height:auto}.service-areas-hero{padding-top:52px}}
+@media(max-width:620px){.service-area-feature-grid{grid-template-columns:1fr}.service-area-feature{padding:24px}.service-areas-hero-figure{border-radius:20px}.service-areas-hero-figure img{height:auto}.service-area-extra-card{padding:24px}}
