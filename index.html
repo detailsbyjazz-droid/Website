@@ -6,7 +6,7 @@
   <title>Mobile Car Detailing Kapolei & Ewa Beach | Details by Jazz</title>
   <meta name="description" content="Convenient mobile car detailing in Kapolei, Ewa Beach and West Oahu. Premium interior and exterior details plus recurring maintenance. Text Details by Jazz for a quote." />
   <link rel="canonical" href="https://detailsbyjazz.com/" />
-  <link rel="stylesheet" href="style.css?v=hybrid-services-2" />
+  <link rel="stylesheet" href="style.css?v=portfolio-home-1" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=4" />
 </head>
 <body>
@@ -32,7 +32,7 @@
       <div class="actions">
         <a class="btn btn-primary" href="quote.html">Get a Quote</a>
         <a class="btn btn-secondary" href="services.html">View Services</a>
-        <a class="btn btn-secondary" href="#previous-work">See My Work</a>
+        <a class="btn btn-secondary" href="our-work.html">See My Work</a>
       </div>
     </div>
     <div class="hero-card home-hero-card" role="img" aria-label="Mobile detailing professional carefully wiping a glossy dark SUV at a tropical home"></div>
@@ -167,20 +167,15 @@
       </div>
       <p>See examples of vehicles I've worked on around Oahu. Every detail is approached with care, whether it's a one-time reset or ongoing maintenance.</p>
     </div>
-    <div class="work-slideshow instagram-reels-showcase" aria-label="Details by Jazz Instagram Reels slideshow">
-      <div class="instagram-reel-stage">
-        <iframe id="featured-instagram-reel" width="420" height="820" title="Details by Jazz Instagram Reel 1 of 6" src="https://www.instagram.com/reel/DfnnDL2vZUl/embed/" loading="lazy" allowfullscreen allow="encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-      </div>
-      <div class="work-slide-controls" aria-label="Choose an Instagram Reel">
-        <button class="work-arrow" type="button" id="work-prev" aria-label="Previous Instagram Reel">&#8592;</button>
-        <span class="work-count" id="work-count" aria-live="polite">1 / 6</span>
-        <button class="work-arrow" type="button" id="work-next" aria-label="Next Instagram Reel">&#8594;</button>
-      </div>
-      <p class="instagram-reel-fallback">Having trouble viewing the video? <a class="text-link" id="reel-original" href="https://www.instagram.com/reel/DfnnDL2vZUl/" target="_blank" rel="noopener noreferrer">Open this Reel on Instagram</a>.</p>
+    <div class="home-portfolio-grid" aria-label="Details by Jazz video portfolio preview">
+      <a class="home-portfolio-link" href="our-work.html" aria-label="Explore detailing video portfolio: Recent work"><img loading="lazy" src="https://drive.google.com/thumbnail?id=1gygV9D7mJnSDt4AdEBdGAWFVnhkFvOri&amp;sz=w640" alt="Detailing video thumbnail from the Details by Jazz archive" /><span class="home-portfolio-overlay"><span aria-hidden="true">▶</span><strong>Watch Our Work</strong></span></a>
+      <a class="home-portfolio-link" href="our-work.html" aria-label="Explore detailing video portfolio: Another recent detail"><img loading="lazy" src="https://drive.google.com/thumbnail?id=16ZH3KP8rJRzPCXXrhXnmgMMo8oGquPFC&amp;sz=w640" alt="Detailing video thumbnail from the Details by Jazz archive" /><span class="home-portfolio-overlay"><span aria-hidden="true">▶</span><strong>Watch Our Work</strong></span></a>
+      <a class="home-portfolio-link" href="our-work.html" aria-label="Explore detailing video portfolio: From the archive"><img loading="lazy" src="https://drive.google.com/thumbnail?id=10RVKv8ErC3NZH6RmyzKfgcip-LZqvjVE&amp;sz=w640" alt="Detailing video thumbnail from the Details by Jazz archive" /><span class="home-portfolio-overlay"><span aria-hidden="true">▶</span><strong>Watch Our Work</strong></span></a>
+      <a class="home-portfolio-link" href="our-work.html" aria-label="Explore detailing video portfolio: More recent work"><img loading="lazy" src="https://drive.google.com/thumbnail?id=176TE5nFl5PhbTPB6Srqku-DjXPKnqTsc&amp;sz=w640" alt="Detailing video thumbnail from the Details by Jazz archive" /><span class="home-portfolio-overlay"><span aria-hidden="true">▶</span><strong>Watch Our Work</strong></span></a>
     </div>
     <div class="work-footer">
-      <p><strong>Want to see more?</strong> Follow along for recent details, finished vehicles and updates.</p>
-      <a class="btn btn-primary" href="https://www.instagram.com/detailsbyjazz/" target="_blank" rel="noopener noreferrer" aria-label="View Details by Jazz on Instagram">View @detailsbyjazz on Instagram ↗</a>
+      <p><strong>Want to see more?</strong> Browse the full archive of detailing videos, presented in one easy-to-explore gallery.</p>
+      <a class="btn btn-primary" href="our-work.html">Explore All Our Work</a>
     </div>
   </div>
 </section>
@@ -199,26 +194,6 @@
     <div><a href="tel:8083843052">808-384-3052</a><br><a href="https://www.instagram.com/detailsbyjazz/" target="_blank">@detailsbyjazz</a></div>
     <div>Kapolei • Ewa Beach • Honolulu • Select Oahu Areas</div>
   </div>
-</footer>
-<script>
-(() => {
-  const ids = ["DfnnDL2vZUl","Dflyk1fM3a1","Dd8HH1fg3LG","Dd5abq2OuEf","DYt0bSOgV34","DYu0w4ePXXf"];
-  const frame = document.getElementById('featured-instagram-reel');
-  const counter = document.getElementById('work-count');
-  const original = document.getElementById('reel-original');
-  if (!frame || !counter || !original) return;
-  let current = 0;
-  function showReel(next) {
-    current = (next + ids.length) % ids.length;
-    const url = 'https://www.instagram.com/reel/' + ids[current] + '/';
-    frame.src = url + 'embed/';
-    frame.title = 'Details by Jazz Instagram Reel ' + (current + 1) + ' of ' + ids.length;
-    original.href = url;
-    counter.textContent = (current + 1) + ' / ' + ids.length;
-  }
-  document.getElementById('work-prev').addEventListener('click', () => showReel(current - 1));
-  document.getElementById('work-next').addEventListener('click', () => showReel(current + 1));
-})();
-</script>
+</footer>>
 </body>
 </html>
