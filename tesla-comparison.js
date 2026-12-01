@@ -10,9 +10,9 @@
   let lastBurstAt = 0;
 
   const describe = value => {
-    if (value === 0) return 'All before';
-    if (value === 100) return 'All after';
-    return value + ' percent after';
+    if (value === 0) return 'All after';
+    if (value === 100) return 'All before';
+    return value + ' percent before';
   };
 
   const update = () => {
