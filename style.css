@@ -433,3 +433,16 @@ footer{padding:38px 0;color:var(--muted);border-top:1px solid var(--line);font-s
 .booking-guide-end{padding-top:42px}
 @media(max-width:900px){.booking-guide-hero-grid,.booking-guide-prep-layout,.booking-guide-faq-layout{grid-template-columns:1fr;gap:26px}.booking-guide-packages{grid-template-columns:repeat(2,minmax(0,1fr))}.booking-guide-packages .booking-guide-package:last-child{grid-column:1/-1}}
 @media(max-width:620px){.booking-guide-hero{padding:58px 0 28px}.booking-guide-hero-aside{padding:24px}.booking-guide-packages{grid-template-columns:1fr}.booking-guide-packages .booking-guide-package:last-child{grid-column:auto}.booking-guide-section{padding:48px 0}.booking-guide-checklist{padding:8px 19px}.booking-guide-expectations .card{padding:24px}}
+
+/* Sitewide responsive quote CTA in navigation */
+.mobile-quote-link{display:none}
+.nav-links{white-space:nowrap}
+.nav-links .btn-primary{flex-shrink:0}
+@media(max-width:1020px){
+  .nav-links{display:none}
+  .mobile-quote-link{display:inline-flex;flex-shrink:0;font-size:.88rem;padding:11px 16px}
+}
+@media(max-width:390px){
+  .mobile-quote-link{padding:10px 12px;font-size:.8rem}
+  .brand strong{font-size:.91rem}
+}
