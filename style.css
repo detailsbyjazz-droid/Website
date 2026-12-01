@@ -505,3 +505,26 @@ body.homepage{
 .honolulu-skyline-hero{padding:0;min-width:0;overflow:hidden;background:#112b41;border-color:rgba(118,199,255,.24)}
 .honolulu-skyline-hero img{display:block;width:100%;height:100%;min-height:440px;object-fit:cover;object-position:center center}
 @media(max-width:860px){.honolulu-skyline-hero{min-height:300px}.honolulu-skyline-hero img{min-height:300px;max-height:450px}}
+
+/* Homepage wave logo: match card proportions to artwork, removing empty bands. */
+.homepage .home-hero-card.home-logo-hero{
+  display:block;
+  min-width:0;
+  min-height:0;
+  aspect-ratio:1672 / 941;
+  padding:0;
+  overflow:hidden;
+  background:#04101f;
+  border:1px solid rgba(82,156,218,.23);
+  border-radius:32px;
+}
+.homepage .home-logo-hero img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+}
+@media(max-width:860px){
+  .homepage .home-hero-card.home-logo-hero{min-height:0;aspect-ratio:1672 / 941}
+}
