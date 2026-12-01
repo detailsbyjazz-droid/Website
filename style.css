@@ -486,3 +486,17 @@ body.homepage{
     radial-gradient(ellipse 95% 22% at 16% 72%,rgba(27,91,137,.085),transparent 80%),
     linear-gradient(180deg,#111d2d 0%,#101a28 25%,#0d1825 52%,#0d1722 76%,#0c1520 100%);
 }
+
+/* Homepage-only subtle, one-time on-scroll reveals */
+@media (prefers-reduced-motion: no-preference) {
+  .homepage .scroll-reveal {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+    transition: opacity 480ms ease-out, transform 480ms cubic-bezier(.2,.7,.2,1);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+  .homepage .scroll-reveal.is-revealed {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
