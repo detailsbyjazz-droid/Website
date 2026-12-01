@@ -478,3 +478,11 @@ footer{padding:38px 0;color:var(--muted);border-top:1px solid var(--line);font-s
 .mobile-site-menu nav a{display:block;padding:12px 14px;border-radius:10px;color:var(--text);font-size:.95rem}
 .mobile-site-menu nav a:hover,.mobile-site-menu nav a[aria-current="page"]{background:rgba(27,152,232,.16)}
 @media(max-width:390px){.nav{gap:7px}.mobile-site-menu summary{width:38px;height:38px}.mobile-quote-link{padding:10px 11px;font-size:.78rem}.brand{letter-spacing:.04em}}
+
+/* Home-only: continuous deep navy instead of an early fade into pure black */
+body.homepage{
+  background:
+    radial-gradient(ellipse 90% 23% at 75% 34%,rgba(27,77,119,.10),transparent 80%),
+    radial-gradient(ellipse 95% 22% at 16% 72%,rgba(27,91,137,.085),transparent 80%),
+    linear-gradient(180deg,#111d2d 0%,#101a28 25%,#0d1825 52%,#0d1722 76%,#0c1520 100%);
+}
