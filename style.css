@@ -549,3 +549,27 @@ body.homepage{
 .tesla-compare-bottom .btn{flex-shrink:0}
 @media(max-width:680px){.tesla-transformation{padding:46px 0}.tesla-compare-card{padding:9px;border-radius:19px}.tesla-compare{border-radius:12px;aspect-ratio:4/3}.tesla-compare-handle{width:44px;height:44px;font-size:1.22rem}.tesla-compare-tag{font-size:.7rem;top:10px;padding:5px 9px}.tesla-compare-tag-before{left:10px}.tesla-compare-tag-after{right:10px}.tesla-compare-bottom{flex-direction:column;align-items:stretch;padding:0 7px 7px}.tesla-compare-bottom .btn{width:100%}}
 @media(prefers-reduced-motion:reduce){.tesla-compare-bubble{animation:none;display:none}}
+
+/* Gallery: mobile Drive video preview. Match portrait video proportions and
+   size for viewport height so controls and footer remain on screen. */
+@media(max-width:650px){
+  .portfolio-dialog{
+    box-sizing:border-box;
+    width:min(440px,calc(100vw - 24px));
+    max-height:calc(100dvh - 20px);
+    padding:12px;
+    overflow:auto;
+  }
+  #portfolio-player{
+    display:block;
+    box-sizing:border-box;
+    width:min(100%,calc((100dvh - 174px) * .5625));
+    height:auto;
+    aspect-ratio:9 / 16;
+    max-height:none;
+    margin:10px auto;
+    border-radius:12px;
+  }
+  .portfolio-dialog-head h2{font-size:1rem}
+  .portfolio-dialog-bottom{justify-content:center;text-align:center;padding:4px 0 2px}
+}
